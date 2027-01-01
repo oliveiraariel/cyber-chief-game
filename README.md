@@ -10,11 +10,11 @@ Em *Cyber Chief Game*, você assume o cargo de **CTO (Chief Technology Officer)*
 
 ## Como retomar em um novo chat
 
-Comece pelas [instruções de trabalho](AGENTS.md) e pelo [ponto de continuidade](CONTINUIDADE.md). O primeiro arquivo explica como colaborar com o idealizador. O segundo registra onde a história parou, o que foi decidido e quais escolhas continuam abertas.
+Em um chat com acesso ao GitHub, envie apenas esta mensagem.
 
-Você pode copiar esta mensagem para uma nova conversa com acesso ao GitHub.
+> Leia e siga as instruções de https://github.com/oliveiraariel/cyber-chief-game/blob/main/CONTINUIDADE.md
 
-> Vamos retomar o Cyber Chief Game. Acesse https://github.com/oliveiraariel/cyber-chief-game e leia AGENTS.md e CONTINUIDADE.md na versão mais recente. Consulte o GDD e os documentos relevantes. Resuma onde paramos, o que está aprovado e o que falta decidir. Aguarde minha orientação antes de avançar a história ou iniciar a programação.
+O [documento de continuidade](CONTINUIDADE.md) orienta a leitura do [guia de trabalho](AGENTS.md) e dos demais documentos do projeto. Ao concluir, o assistente confirma que está pronto e aguarda sua orientação, sem apresentar um resumo.
 
 ## Documentação do jogo
 

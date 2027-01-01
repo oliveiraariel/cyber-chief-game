@@ -1,6 +1,17 @@
 # Continuidade do Cyber Chief Game
 
-[Como trabalhar](AGENTS.md) · [Visão geral](README.md) · [Design e roteiro](docs/game-design.md) · [Direção visual](docs/direcao-visual.md) · [Problemas](docs/problemas-e-solucoes.md) · [Aplicações](docs/aplicacoes.md)
+## Instruções para o novo chat
+
+Quando o pedido for ler este arquivo ou retomar o projeto, comece por aqui. Use a versão mais recente da branch `main` do repositório [oliveiraariel/cyber-chief-game](https://github.com/oliveiraariel/cyber-chief-game), salvo se o idealizador indicar outra revisão.
+
+1. Leia este arquivo até o fim. Identifique onde a história parou, a fase do projeto e as decisões aprovadas, provisórias e pendentes.
+2. Leia as [instruções de trabalho](AGENTS.md), a [visão geral](README.md) e toda a documentação em `docs/`, incluindo [design e roteiro](docs/game-design.md), [direção visual](docs/direcao-visual.md), [problemas e soluções](docs/problemas-e-solucoes.md) e [propostas de aplicação](docs/aplicacoes.md). Quando um link apontar de volta para um arquivo já lido nesta revisão, siga adiante.
+3. Confira se entendeu a metodologia, as decisões e o ponto de continuidade. Se faltar acesso a algum documento ou houver uma inconsistência que impeça a retomada, informe brevemente o impedimento em vez de confirmar uma leitura incompleta.
+4. Se o pedido for apenas de retomada, **dispense o resumo**. Após concluir a leitura, responda somente com a frase abaixo e aguarde instruções. Mantenha a história, o código e os arquivos como estão.
+
+> Leitura concluída. Contexto assimilado. Pronto para prosseguir.
+
+Se o idealizador já tiver incluído uma tarefa ou pedido um resumo, atenda a esse pedido após a leitura.
 
 ## Retomada rápida
 
@@ -8,9 +19,9 @@
 
 **Onde paramos na história.** A [cena 11](docs/game-design.md#abertura) acabou. Nancy e o estagiário comemoraram a inauguração da SecretWare. O estagiário voltou à mesa. Nancy está na sala de TI, de onde pode ver pela divisória de vidro a luz do primeiro servidor. A aplicação funciona pela internet. O jogador recuperou o controle e pode [explorar livremente](docs/game-design.md#exploração-livre). **Nenhum incidente está ativo. O primeiro ainda não foi escolhido.**
 
-**Onde paramos no projeto.** A abertura e as regras da investigação estão documentadas. A última revisão de design consolidou a referência visual do Game Boy Advance e os estudos de controles móveis. A sessão mais recente organizou a retomada entre chats. Ainda não há jogo executável. A etapa atual consiste em construir a experiência em texto antes de programar.
+**Onde paramos no projeto.** A abertura e as regras da investigação estão documentadas. A última revisão de design consolidou a referência visual do Game Boy Advance e os estudos de controles móveis. A retomada em um novo chat agora começa por este arquivo. Ainda não há jogo executável. A etapa atual consiste em construir a experiência em texto antes de programar.
 
-**Ao voltar.** Leia [AGENTS.md](AGENTS.md). Se o idealizador quiser continuar a história, parta da exploração livre e aguarde o trecho que ele quiser construir. Se quiser discutir o projeto, há três caminhos possíveis abaixo. Nenhum deles foi escolhido como próxima tarefa obrigatória.
+**Ao voltar.** Se o idealizador quiser continuar a história, parta da exploração livre e aguarde o trecho que ele quiser construir. Se quiser discutir o projeto, há três caminhos possíveis abaixo. Nenhum deles foi escolhido como próxima tarefa obrigatória.
 
 | Caminho | Primeira questão útil | Onde consultar |
 | --- | --- | --- |
@@ -71,5 +82,6 @@ Como proposta para a futura implementação, depois de autorizada, escolher com 
 | [Design v0.1 e v0.2](https://github.com/oliveiraariel/cyber-chief-game/commit/1f2b874ee07cccf30e9c7a30dacbcd2e8546ac68) | Roteiro com onze cenas, vila, residência, investigação guiada e 64 ocorrências candidatas. |
 | [Design v0.3](https://github.com/oliveiraariel/cyber-chief-game/commit/0bcd40beec48ec3ce8da83820b3090051bcd7561) | Direção visual baseada nas doze referências, com estudos de controles para celular. |
 | 01/01/2027 · Continuidade | Criados este documento e o guia de trabalho para retomar com outro chat ou assistente. O roteiro e as decisões de design continuam na v0.3. |
+| 01/01/2027 · Retomada em novo chat | Este arquivo passou a orientar a leitura da documentação completa. A confirmação padrão é breve e sem resumo. |
 
-**Na próxima atualização**, reescreva a retomada rápida com o estado real, mova escolhas resolvidas para as decisões, ajuste as pendências e registre no histórico a mudança e seu motivo. Os documentos específicos guardam os detalhes. O Git preserva as revisões anteriores.
+**Na próxima atualização**, mantenha as instruções de retomada no início do arquivo, reescreva a seção “Retomada rápida” com o estado real, mova escolhas resolvidas para as decisões, ajuste as pendências e registre no histórico a mudança e seu motivo. Os documentos específicos guardam os detalhes. O Git preserva as revisões anteriores.

@@ -4,10 +4,9 @@ Este guia vale para todo o repositório. Ele orienta novos chats, o OpenClaw e o
 
 ## Ao retomar
 
-1. Leia este guia e [CONTINUIDADE.md](CONTINUIDADE.md) na revisão em que vai trabalhar. Confira a última alteração publicada e eventuais mudanças locais para evitar sobrescrever trabalho em andamento.
-2. Na primeira sessão, conheça a [proposta](README.md) e o [documento de design do jogo](docs/game-design.md). Para retomar a narrativa, releia o fim da [abertura](docs/game-design.md#abertura) e a [exploração livre](docs/game-design.md#exploração-livre).
-3. Consulte o documento específico da tarefa. A [direção visual](docs/direcao-visual.md) orienta arte e interação. O [catálogo de problemas](docs/problemas-e-solucoes.md) contém situações candidatas. As [propostas de aplicação](docs/aplicacoes.md) preservam alternativas de serviço.
-4. Se o pedido for apenas retomar, resuma em poucas linhas a fase, o ponto exato da história, as decisões abertas e o próximo assunto possível. Aguarde a escolha do idealizador. Se ele já indicou a tarefa, siga com ela sem pedir nova autorização para o que já foi autorizado.
+Siga as [instruções no início de CONTINUIDADE.md](CONTINUIDADE.md#instruções-para-o-novo-chat). Elas definem a ordem de leitura e a confirmação breve, sem resumo, para quem pediu apenas a retomada. Se já leu este guia na mesma revisão, prossiga para o próximo documento. Caso o idealizador tenha indicado uma tarefa, execute-a após a leitura dentro do escopo autorizado.
+
+Antes de editar, confira a última alteração publicada e eventuais mudanças locais para preservar o trabalho em andamento.
 
 Se houver divergência, confira os documentos específicos e o histórico do Git. Uma decisão nova e explícita do idealizador pode mudar a anterior. Registre essa mudança nos arquivos afetados. Pergunte apenas quando a ambiguidade afetar o resultado e o contexto não permitir resolvê-la.
 
@@ -30,7 +29,7 @@ Dê espaço para explorar e descansar. Deixe o aprofundamento técnico disponív
 ## Como manter a continuidade
 
 1. Atualize o documento do assunto a cada mudança relevante. Preserve os identificadores dos casos e os trechos aprovados que não foram afetados.
-2. No mesmo conjunto de alterações, revise [CONTINUIDADE.md](CONTINUIDADE.md). Atualize o resumo inicial, o ponto de parada, as pendências e a última sessão. Registre a data, o que mudou, por quê e o que falta. Mantenha o histórico curto. O Git guarda os detalhes.
+2. No mesmo conjunto de alterações, revise [CONTINUIDADE.md](CONTINUIDADE.md). Preserve as instruções de retomada no início. Atualize a seção “Retomada rápida”, o ponto de parada, as pendências e o registro da última sessão. Registre a data, o que mudou, por quê e o que falta. Mantenha o histórico curto. O Git guarda os detalhes.
 3. Atualize este guia quando mudar a forma de trabalhar. Ajuste o [README](README.md) se mudarem a visão geral, a navegação ou a versão do design. Uma revisão de organização não exige nova versão do jogo.
 4. Ao encerrar uma sessão relevante, confira se outro chat conseguiria continuar sem a conversa anterior. Se uma proposta ainda aguarda decisão, marque-a como tal. Uma sessão só de consulta pode terminar sem alterações.
 5. Revise o conjunto de mudanças, os links e a coerência entre documentos. Mantenha dados pessoais, conversas privadas, credenciais e capturas de referência privadas fora do repositório público.
