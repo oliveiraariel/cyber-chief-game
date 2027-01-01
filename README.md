@@ -6,7 +6,15 @@
 
 Em *Cyber Chief Game*, você assume o cargo de **CTO (Chief Technology Officer)**, a pessoa responsável pela direção de tecnologia de uma empresa que acaba de nascer. A equipe é pequena, o orçamento é limitado e o primeiro servidor fica na própria empresa. Pela internet, os clientes já dependem da aplicação que ele hospeda.
 
-**Fase de concepção** · Registro inicial de 30 de dezembro de 2026. O jogo ainda não possui versão jogável.
+**Fase de concepção** · Android e iOS · Documentação de design v0.2 · Ainda sem versão jogável.
+
+## Documentação do jogo
+
+| Documento | O que você encontra |
+| --- | --- |
+| [Design e roteiro do jogo](docs/game-design.md) | A vila, o elenco, as onze cenas de abertura e as regras da investigação guiada. |
+| [Problemas e soluções](docs/problemas-e-solucoes.md) | 64 situações candidatas, com sinais, falas, intervenções e formas de conferir o resultado. |
+| [Propostas para a aplicação](docs/aplicacoes.md) | Dez ideias para o serviço que os moradores e demais clientes vão usar. |
 
 ## Por que criar este jogo?
 
@@ -16,15 +24,15 @@ O objetivo é dar a estudantes e entusiastas um espaço para experimentar soluç
 
 ## A experiência do jogador
 
-A proposta é um RPG de gestão com visão de cima (*top-down*), inspirado na exploração dos RPGs clássicos de portátil. O jogador cria seu personagem, escolhe seu nome e sua aparência e participa da primeira reunião entre os sócios e gestores da empresa, provisoriamente chamada **SecretWare**.
+A aventura se passa em uma pequena vila contemporânea. A visão de cima (*top-down*), os caminhos entre casas, as conversas e a exploração em pixel art 2D têm como referência os RPGs de Pokémon do Game Boy Color. Os cenários e personagens serão originais.
 
-A empresa começa com uma aplicação acessível pela internet. O servidor web, a aplicação e o banco de dados dividem os recursos de uma única máquina local. Conforme o negócio cresce, o jogador decide quando otimizar o que já existe, ampliar a estrutura ou contratar serviços de nuvem.
+Você escolhe seu personagem e participa da primeira reunião da **SecretWare**, nome provisório da empresa. Com a ajuda de quem faz estágio em TI, monta o servidor na bancada, conecta a rede e acompanha a instalação. Quando a aplicação entra no ar, você pode explorar o escritório, visitar a vila ou descansar em casa.
 
-Reuniões, comunicados e conversas com personagens apresentam novas demandas, falhas e sinais de riscos que ainda podem ser evitados. O ritmo dá tempo para investigar e comparar alternativas. Quem quiser ajuda poderá pedir dicas graduais, da primeira pista à comparação das vantagens e limitações de cada solução.
+Um convite para reunião, um aviso no computador ou uma luz apagada na sala técnica podem chamar sua atenção. Aproxime-se e toque no computador ou no servidor. A tela mostra uma pista. Em um balão, o protagonista comenta o que percebeu, em pensamento ou em conversa com a pessoa que faz estágio. O jogo sugere primeiro a ação mais provável. Conforme as pistas, pode oferecer uma segunda ou até uma terceira solução. O jogador decide, observa o efeito e pode pedir uma explicação curta.
 
 ## Uma decisão na prática
 
-Considere a reclamação de lentidão da abertura. A mesma queixa pode levar a decisões bem diferentes.
+A pergunta no início desta página ilustra uma situação possível. Cada linha abaixo representa uma investigação diferente para a mesma queixa.
 
 | O que o jogador descobre | Uma intervenção possível | Como avaliar o resultado |
 | --- | --- | --- |
@@ -32,7 +40,7 @@ Considere a reclamação de lentidão da abertura. A mesma queixa pode levar a d
 | Só a busca de registros antigos demora. | Examinar a consulta e testar um índice no banco de dados. | Comparar a busca antes e depois e medir o impacto nas gravações. |
 | A demanda aumentou de forma permanente e a aplicação usa toda a CPU disponível. | Comparar uma máquina mais potente com a distribuição da carga entre servidores. | Repetir o teste com a demanda prevista e verificar se o banco ainda tem capacidade. |
 
-Esses exemplos ilustram a mecânica proposta. Cada escolha compromete parte do orçamento, ocupa tempo e pode introduzir novas dependências. Uma segunda máquina pode aliviar o processamento e, ao mesmo tempo, aumentar a disputa por conexões com o banco de dados.
+Esses exemplos ilustram a mecânica proposta. Cada escolha pode consumir tempo, comprometer o orçamento ou introduzir novas dependências. Uma segunda máquina pode aliviar o processamento e, ao mesmo tempo, aumentar a disputa por conexões com o banco de dados.
 
 ## O que o jogador poderá aprender
 
@@ -49,10 +57,10 @@ A prioridade inicial é explorar redes, escalabilidade e disponibilidade, com se
 
 A finalidade da aplicação é uma das principais decisões criativas em aberto. Ela determinará quem depende do serviço, por que ele precisa estar disponível e como o jogador perceberá as consequências de uma falha.
 
-O [catálogo das dez propostas de aplicação](docs/aplicacoes.md) preserva as ideias originais, dos armários inteligentes à comunicação entre realidades paralelas. A ficção científica e o cyberpunk são referências possíveis. A ambientação e a história permanecem abertas.
+O [catálogo das dez propostas de aplicação](docs/aplicacoes.md) preserva as ideias originais, dos armários inteligentes à comunicação entre realidades paralelas. O serviço poderá ter elementos de ficção científica. A vila e a vida cotidiana têm ambientação contemporânea.
 
 ## Desenvolvimento com auxílio de IA
 
 O projeto prevê o uso de inteligência artificial como apoio à pesquisa, à documentação, à avaliação das mecânicas e, futuramente, à implementação e aos testes. O planejamento inicial considera o OpenClaw para organizar esse trabalho.
 
-Este repositório registra a visão inicial do projeto. A primeira etapa consiste em escolher a finalidade da aplicação e definir quais situações de TI melhor demonstram o valor das decisões do jogador.
+O registro inicial do projeto é de 30 de dezembro de 2026. A versão 0.2 do design chega até a exploração livre. A finalidade da aplicação, a escolha do primeiro incidente e a seleção de casos para a primeira versão jogável seguem em aberto.
