@@ -8,6 +8,14 @@ Em *Cyber Chief Game*, você assume o cargo de **CTO (Chief Technology Officer)*
 
 **Fase de concepção** · Android e iOS · Documentação de design v0.3 · Ainda sem versão jogável.
 
+## Como retomar em um novo chat
+
+Comece pelas [instruções de trabalho](AGENTS.md) e pelo [ponto de continuidade](CONTINUIDADE.md). O primeiro arquivo explica como colaborar com o idealizador. O segundo registra onde a história parou, o que foi decidido e quais escolhas continuam abertas.
+
+Você pode copiar esta mensagem para uma nova conversa com acesso ao GitHub.
+
+> Vamos retomar o Cyber Chief Game. Acesse https://github.com/oliveiraariel/cyber-chief-game e leia AGENTS.md e CONTINUIDADE.md na versão mais recente. Consulte o GDD e os documentos relevantes. Resuma onde paramos, o que está aprovado e o que falta decidir. Aguarde minha orientação antes de avançar a história ou iniciar a programação.
+
 ## Documentação do jogo
 
 | Documento | O que você encontra |
