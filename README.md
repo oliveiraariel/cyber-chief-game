@@ -6,13 +6,14 @@
 
 Em *Cyber Chief Game*, você assume o cargo de **CTO (Chief Technology Officer)**, a pessoa responsável pela direção de tecnologia de uma empresa que acaba de nascer. A equipe é pequena, o orçamento é limitado e o primeiro servidor fica na própria empresa. Pela internet, os clientes já dependem da aplicação que ele hospeda.
 
-**Fase de concepção** · Android e iOS · Documentação de design v0.2 · Ainda sem versão jogável.
+**Fase de concepção** · Android e iOS · Documentação de design v0.3 · Ainda sem versão jogável.
 
 ## Documentação do jogo
 
 | Documento | O que você encontra |
 | --- | --- |
 | [Design e roteiro do jogo](docs/game-design.md) | A vila, o elenco, as onze cenas de abertura e as regras da investigação guiada. |
+| [Direção visual e controles](docs/direcao-visual.md) | Síntese de 12 referências visuais, arte da vila, diálogos, ajuda e controles móveis ajustáveis em estudo. |
 | [Problemas e soluções](docs/problemas-e-solucoes.md) | 64 situações candidatas, com sinais, falas, intervenções e formas de conferir o resultado. |
 | [Propostas para a aplicação](docs/aplicacoes.md) | Dez ideias para o serviço que os moradores e demais clientes vão usar. |
 
@@ -24,7 +25,7 @@ O objetivo é dar a estudantes e entusiastas um espaço para experimentar soluç
 
 ## A experiência do jogador
 
-A aventura se passa em uma pequena vila contemporânea. A visão de cima (*top-down*), os caminhos entre casas, as conversas e a exploração em pixel art 2D têm como referência os RPGs de Pokémon do Game Boy Color. Os cenários e personagens serão originais.
+A aventura se passa em uma pequena vila contemporânea. A visão de cima (*top-down*), os caminhos entre casas, as conversas e a exploração em pixel art 2D têm como referência os RPGs de Pokémon do **Game Boy Advance (GBA)**. Os cenários e personagens serão originais.
 
 Você escolhe seu personagem e participa da primeira reunião da **SecretWare**, nome provisório da empresa. Com a ajuda de quem faz estágio em TI, monta o servidor na bancada, conecta a rede e acompanha a instalação. Quando a aplicação entra no ar, você pode explorar o escritório, visitar a vila ou descansar em casa.
 
@@ -63,4 +64,4 @@ O [catálogo das dez propostas de aplicação](docs/aplicacoes.md) preserva as i
 
 O projeto prevê o uso de inteligência artificial como apoio à pesquisa, à documentação, à avaliação das mecânicas e, futuramente, à implementação e aos testes. O planejamento inicial considera o OpenClaw para organizar esse trabalho.
 
-O registro inicial do projeto é de 30 de dezembro de 2026. A versão 0.2 do design chega até a exploração livre. A finalidade da aplicação, a escolha do primeiro incidente e a seleção de casos para a primeira versão jogável seguem em aberto.
+O registro inicial do projeto é de 30 de dezembro de 2026. A versão 0.3 reúne a direção visual e o roteiro até a exploração livre. A finalidade da aplicação, a escolha do primeiro incidente e a seleção de casos para a primeira versão jogável seguem em aberto.

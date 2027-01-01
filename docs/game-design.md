@@ -1,12 +1,12 @@
 # Cyber Chief Game · Documento de design do jogo
 
-[Apresentação](../README.md) · [Problemas e soluções](problemas-e-solucoes.md) · [Dez propostas de aplicação](aplicacoes.md)
+[Apresentação](../README.md) · [Direção visual e controles](direcao-visual.md) · [Problemas e soluções](problemas-e-solucoes.md) · [Dez propostas de aplicação](aplicacoes.md)
 
-**Versão 0.2 · 1º de janeiro de 2027 · Concepção e pré-produção**
+**Versão 0.3 · 1º de janeiro de 2027 · Concepção e pré-produção**
 
 Uma luz se apaga na sala ao lado. Pela divisória de vidro, Nancy enxerga a torre que montou com as próprias mãos. O que aconteceu? Basta caminhar até o equipamento e tocar nele para começar a descobrir.
 
-O documento orienta a escrita, o desenho das telas e a futura implementação. O roteiro consolidado termina quando o jogador ganha liberdade para explorar. A imagem acima e os exemplos de incidentes demonstram a mecânica que poderá ser usada depois. A escolha da primeira ocorrência permanece aberta.
+O documento orienta a escrita, o desenho das telas e a futura implementação. O roteiro consolidado termina quando o jogador ganha liberdade para explorar. A situação acima e os exemplos de incidentes demonstram a mecânica que poderá ser usada depois. A escolha da primeira ocorrência permanece aberta.
 
 | Para consultar | Conteúdo |
 | --- | --- |
@@ -42,11 +42,15 @@ Ao longo do projeto poderão surgir hardware, sistemas operacionais, redes, apli
 
 ### Direção visual e controles
 
-RPG educativo de exploração e gestão para **Android e iOS**, em terceira pessoa com visão superior (*top-down*) e pixel art 2D. A referência visual principal são os **jogos de Pokémon do Game Boy Color**, especialmente a escala dos personagens, a leitura das ruas, as transições entre interiores e exteriores e o ritmo das conversas. Personagens, mapas, objetos, interfaces e animações terão desenhos originais.
+RPG educativo de exploração e gestão para **Android e iOS**, em terceira pessoa com visão superior (*top-down*) e pixel art 2D. Os **jogos de Pokémon do Game Boy Advance (GBA)** são a principal referência para a escala dos personagens, o desenho das ruas, as transições entre interiores e exteriores e o ritmo das conversas. Personagens, mapas, objetos, interfaces e animações terão desenhos originais.
 
 A vila é pequena, acolhedora e **contemporânea**. Casas com jardins, caminhos, árvores e uma praça ajudam a reconhecer a vizinhança. Mesmo que o serviço oferecido pela empresa envolva ficção científica, a cidade mantém a aparência de uma vila do presente.
 
 A câmera permite ver o chão, a frente dos móveis, as portas e os personagens. A caminhada tem quatro direções. Ao montar uma máquina ou consultar uma tela, a vista muda para um detalhe do objeto. Ao fechar, o personagem continua junto ao objeto, na mesma sala. Balões curtos deixam visíveis o rosto de quem fala e o que motivou a conversa. Som e cor reforçam avisos que também possuem ícone e texto.
+
+O [guia de direção visual](direcao-visual.md) reúne a leitura das doze capturas de referência e aplica seus princípios à vila, à casa, à empresa e à investigação guiada. Caminhos, portas e tapetes ajudam a encontrar as passagens. A luz da torre, visível pelo vidro, pode dar a primeira pista de um problema. Para conversas mais longas, experimentar uma caixa inferior com uma ou duas linhas por vez, preservando os balões para reações curtas.
+
+Os [estudos de controles no celular](direcao-visual.md#controles-no-celular) comparam o quadro acima dos comandos em retrato com os controles nas laterais em paisagem. O editor observado permite mudar tamanho e posição. A proposta para o jogo combina toque direto e comandos virtuais. A orientação inicial, a presença de botões auxiliares e as opções de personalização serão decididas após testes.
 
 | Ação | Interação prevista no celular |
 | --- | --- |
@@ -477,7 +481,7 @@ Uma ação pode ser imediata, temporária, corretiva, preventiva ou estrutural. 
 | Tecnologia fictícia | Uma torre local, rede empresarial própria e instalação visual. | Modelos, especificações, compatibilidade, capacidade inicial, indicadores e fornecedores. |
 | Experiência | Exploração tranquila, investigação guiada e até três soluções pertinentes. | Seleção e simplificação dos casos, primeira ocorrência, frequência, dicas finais e balanceamento. |
 | Tempo e recursos | Casa para descanso e decisões com orçamento. | Relógio, efeitos de descanso, economia, valores, despesas e duração das intervenções. |
-| Produção | Android e iOS, pixel art 2D e apoio de IA previsto com OpenClaw. | Motor, implementação, orientação da tela, controles finais, arte e identidade sonora. |
+| Produção | Android e iOS, pixel art 2D com referência no GBA e apoio de IA previsto com OpenClaw. | Motor, implementação, orientações suportadas, configuração dos controles, arte final e identidade sonora. |
 
 ### Histórico
 
@@ -485,3 +489,4 @@ Uma ação pode ser imediata, temporária, corretiva, preventiva ou estrutural. 
 | --- | --- | --- |
 | 0.1 | 01/01/2027 | Concepção, equipe, infraestrutura e onze cenas até a exploração livre. |
 | 0.2 | 01/01/2027 | Vila e casa, acontecimentos, evolução, custos e catálogo. A revisão aprovada inclui inspeção por toque, balões de percepção e soluções progressivas. |
+| 0.3 | 01/01/2027 | Referência visual atualizada para Game Boy Advance (GBA). Novo guia de arte, interação, orientações de tela e edição dos controles. |
